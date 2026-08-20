@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lemoncasino-vip.onrender.com/sitemap.xml
